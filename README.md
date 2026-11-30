@@ -19,5 +19,5 @@ I love turning ideas into real applications, experimenting with APIs, and explor
   <img src="https://img.shields.io/badge/API_Development-292027?style=flat-square&labelColor=292027&color=f0b0c2" alt="API development">
   <img src="https://img.shields.io/badge/Generative_AI_/_RAG-292027?style=flat-square&labelColor=292027&color=f0b0c2" alt="Generative AI and RAG">
 </p><hr><p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"><em>LinkedIn ↗</em></a>
+  <a href="https://www.linkedin.com/in/twinkle-sati-a5925730a/"><em>LinkedIn ↗</em></a>
 </p>
